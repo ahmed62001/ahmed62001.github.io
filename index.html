@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmed Mohamed — Software Engineer, Data &amp; Technical Operations</title>
+    <meta
+      name="description"
+      content="Portfolio of Ahmed Mohamed (Ahmed Mohamed Sayed) — Cairo-based Software Engineer, Data Analyst, and Technical Operations Specialist with 4+ years of accounting, client support, and hands-on web, Android, and Python projects."
+    />
+    <meta name="author" content="Ahmed Mohamed Sayed" />
+    <meta name="theme-color" content="#080A0D" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ahmed Mohamed — Software Engineer, Data &amp; Technical Operations" />
+    <meta
+      property="og:description"
+      content="Explore featured projects (VitalsScout, BacktestLab, AlGallad), technical skills, 4+ years of operational experience, and direct contact links."
+    />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ahmed Mohamed — Software Engineer, Data &amp; Technical Operations" />
+    <meta
+      name="twitter:description"
+      content="Cairo-based Software Engineer, Data Analyst &amp; Technical Operations Specialist building web, mobile, and data-driven software."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+            if (meta) meta.setAttribute('content', '#F8F7F4');
+          } else {
+            document.documentElement.classList.add('dark');
+            if (meta) meta.setAttribute('content', '#080A0D');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

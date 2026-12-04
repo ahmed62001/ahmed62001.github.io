@@ -1,0 +1,5 @@
+node_modules
+dist
+.DS_Store
+*.local
+gemini-code-1795972076389.md
